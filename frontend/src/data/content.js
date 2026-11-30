@@ -177,7 +177,7 @@ export const WORK = [
     id: "nabil",
     group: "Entrepreneurial Experience",
     title: "Nabil School of Social Entrepreneurship Fellowship Program",
-    text: "I was selected to join the Nabil School of Social Entrepreneurship, where I participated in weekly sessions exploring socially driven, scalable ventures. The program strengthened my leadership approach and deepened my understanding of sustainable innovation.",
+    text: "I was selected to join the Nabil School of Social Entrepreneurship Fellowship Program, where I participated in weekly sessions exploring socially driven, scalable ventures. The program strengthened my leadership approach and deepened my understanding of sustainable innovation.",
     bullets: [
       "Gained practical experience in identifying community needs through structured field interviews and root-cause analysis methods.",
       "Learned to design clear and sustainable business models supported by realistic budgeting and resource planning.",
