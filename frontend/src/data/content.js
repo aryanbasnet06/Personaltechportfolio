@@ -208,12 +208,12 @@ export const WORK = [
   {
     id: "helloworld",
     title: "AI Engineer, Hello World IT Solutions",
-    text: "As an AI Engineer, I worked on developing an AI-based diagnostic model to support the identification of pneumonia and tuberculosis from chest X-ray images.",
-    bullets: [
-      "Developed a diagnostic model using a dataset of 7,132 chest X-ray images.",
-      "Built a lightweight model architecture with 3.7 million parameters.",
-      "Achieved 94% overall diagnostic accuracy in model evaluation.",
-      "Received validation from medical experts regarding its potential clinical applicability.",
+bullets: [
+  "Developed a BERT-based NLP classifier to assess the cognitive complexity of Nepal’s school curriculum.",
+  "Designed and implemented a BERT-based NLP classification model.",
+  "Analyzed 88 learning objectives from Nepal’s school curriculum.",
+  "Evaluated model performance against manually categorized learning objectives.",
+  "Achieved approximately 92% classification accuracy during model evaluation."
     ],
     image: img("hello-world-it-solutions-logo"),
     alt: "Hello World IT Solutions logo",
@@ -224,11 +224,12 @@ export const WORK = [
     title: "Project Coordinator: Urban TB Control Initiative, Japan-Nepal Health and Tuberculosis Research Association",
     text: "During my role as Project Coordinator for the Urban TB Control Initiative at JANTRA, I worked on strengthening diagnostic access and community-level tuberculosis surveillance in high-density urban areas.",
     bullets: [
-      "Collaborated with medical officers and field teams to oversee AI-assisted X-ray screening and TB-LAMP testing.",
-      "Led screening operations reaching over 2,500 individuals and supported effective linkage to treatment.",
-      "Trained 52 healthcare staff on diagnostic protocols and reporting systems.",
-      "Organized and facilitated 12 structured review meetings to refine strategies and track progress.",
-    ],
+  "Organized AI-assisted tuberculosis screening for 500+ people.",
+  "Facilitated the use of AI-powered chest X-rays for preliminary TB detection.",
+  "Coordinated TB-LAMP testing to support tuberculosis diagnosis.",
+  "Supported 24 healthcare staff with diagnosis and reporting of suspected TB cases.",
+  "Mobilized and coordinated 50+ volunteers across 2 wards to lead community outreach and expand screening coverage."
+],
     image: img("jantra-logo"),
     alt: "Japan-Nepal Health and Tuberculosis Research Association logo",
   },
