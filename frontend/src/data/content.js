@@ -192,7 +192,7 @@ export const WORK = [
   {
     id: "npf",
     title: "Research Intern, National Policy Forum Nepal",
-    text: "As a Research Intern in Education Policy at the National Policy Forum, I contribute to research on education reform, public education systems, and learning outcomes in Nepal. My work involves reviewing existing research, supporting policy development, and examining ways to improve teaching and student learning.",
+    text: "As a Research Intern in Education Policy at the National Policy Forum, I contributed to research on education reform, public education systems, and learning outcomes in Nepal. My work involved reviewing existing research, supporting policy development, and examining ways to improve teaching and student learning.",
     bullets: [
   "Conducted literature reviews and policy analysis on Nepal’s education system.",
   "Authored and published two policy articles on AI in public education and the impact of remittances on education.",
@@ -206,6 +206,7 @@ export const WORK = [
   {
     id: "helloworld",
     title: "AI Engineer, Hello World IT Solutions",
+    text: "I worked as a Machine Learning Engineer, developing a BERT-based NLP model to classify 88 curriculum learning objectives across six levels of Bloom’s taxonomy, achieving approximately 92% accuracy.",
 bullets: [
   "Developed a BERT-based NLP classifier to assess the cognitive complexity of Nepal’s school curriculum.",
   "Designed and implemented a BERT-based NLP classification model.",
