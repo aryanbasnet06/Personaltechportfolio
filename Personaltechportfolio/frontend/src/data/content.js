@@ -1,5 +1,4 @@
-
-export const img = (name) => `/images/opt/${name}.${["billionbricks", "ministry"].includes(name) ? "png" : "webp"}`;
+export const img = (name) => `/images/opt/${name}.webp`;
 
 export const NAV = [
   ["/", "Home"],
@@ -23,14 +22,7 @@ export const ABOUT = [
   "My work also includes AI engineering and education policy research. I am interested in understanding how technology, research, and better-designed systems can address real-world challenges. By bringing together technology, education, and social entrepreneurship, I hope to develop meaningful solutions that expand access to learning and create greater opportunities for underserved communities.",
 ];
 
-export const MARQUEE = [
-  "Computerphile",
-  "Social Entrepreneur",
-  "Policy Researcher",
-  "Technology",
-  "Education",
-  "Social Development",
-];
+export const MARQUEE = ["Computerphile", "Social Entrepreneur", "Policy Researcher", "Technology", "Education", "Social Development"];
 
 export const EXPLORE = [
   { to: "/community", label: "Community Involvement", note: "Social Impact Initiatives", image: img("vidhata") },
@@ -110,10 +102,7 @@ export const PROJECTS = [
     tag: "Research Project",
     title: "Understanding the Impact of Artificial Intelligence (AI) Tools on Teaching and Learning in Government Schools in Nepal",
     text: "Understanding the Impact of Artificial Intelligence (AI) Tools on Teaching and Learning in Government Schools in Nepal” is a research study that examines how AI tools influence teaching effectiveness and student learning outcomes in Nepal’s public schools. Using data collected from 412 teachers across 78 government schools, the study explores the role of teacher readiness, digital infrastructure, and AI adoption in education. It highlights how AI can support classroom learning when combined with proper teacher training and equitable access to technology, while also identifying key challenges faced by rural and low-resource schools.",
-    cta: {
-      label: "Read the paper",
-      href: "https://www.ijraset.com/best-journal/understanding-the-impact-of-artificial-intelligence-ai-tools-on-teaching-and-learning-in-government-schools-in-nepal",
-    },
+    cta: { label: "Read the paper", href: "https://www.ijraset.com/best-journal/understanding-the-impact-of-artificial-intelligence-ai-tools-on-teaching-and-learning-in-government-schools-in-nepal" },
     image: img("research_paper"),
     alt: "First page of the research paper on AI tools in Nepal's government schools",
     portrait: true,
@@ -155,11 +144,7 @@ export const PROJECTS = [
       ["Beginner-Friendly Content", "Designed for students with little or no prior experience."],
       ["Community-Focused Learning", "Encouraging and supporting Nepal’s growing tech community."],
     ],
-    demo: {
-      id: "C-jafqSxrks",
-      thumb: img("techwitharyan-demo"),
-      title: "Tech With Aryan – Video Demonstration",
-    },
+    demo: { id: "C-jafqSxrks", thumb: img("techwitharyan-demo"), title: "Tech With Aryan – Video Demonstration" },
   },
 ];
 
@@ -169,17 +154,9 @@ export const LEADERSHIP = {
     title: ["Founder & Captain", "Rato Bangala School Quiz Team"],
     text: "I founded and led my school’s quiz team at the national level competitions, building a committed group of students united by a genuine interest in learning. As captain, I coordinated regular practice sessions, guided team strategy, and fostered a culture of preparation, teamwork, and intellectual curiosity.",
     image: img("rbs_quiz_team"),
-    roles: [
-      ["Founder", "Conceptualized the team and its academic vision."],
-      ["Captain", "Led the school team in national-level competitions."],
-      ["Mentor", "Trained juniors to ensure continuity and excellence."],
-    ],
+    roles: [["Founder", "Conceptualized the team and its academic vision."], ["Captain", "Led the school team in national-level competitions."], ["Mentor", "Trained juniors to ensure continuity and excellence."]],
     galleryTitle: "Competitions & Recognition",
-    gallery: [
-      [img("rbs_quiz"), "Quiz competition"],
-      [img("rbs_quiz_certificate_team"), "Team certificate"],
-      [img("rbs_quiz_certificate"), "Award certificate"],
-    ],
+    gallery: [[img("rbs_quiz"), "Quiz competition"], [img("rbs_quiz_certificate_team"), "Team certificate"], [img("rbs_quiz_certificate"), "Award certificate"]],
   },
   club: {
     tag: "Innovation & Impact",
@@ -189,18 +166,9 @@ export const LEADERSHIP = {
       "Building on this foundation, I led the team in developing a glove that translates sign language into text, integrating hardware and software components. I also led club teams in national and regional hackathons, coordinating project development and supporting focused, collaborative work under competitive conditions.",
     ],
     image: img("gloves"),
-    roles: [
-      ["Assistive Glove", "Wearable technology translating sign language into text."],
-      ["National Hackathon", "First-prize winner representing RBS."],
-      ["Civic-Tech Platform", "Web app built for a garbage-cleaning agency."],
-      ["Best Project Award", "Winner at RBS Science Expo 2023."],
-    ],
+    roles: [["Assistive Glove", "Wearable technology translating sign language into text."], ["National Hackathon", "First-prize winner representing RBS."], ["Civic-Tech Platform", "Web app built for a garbage-cleaning agency."], ["Best Project Award", "Winner at RBS Science Expo 2023."]],
     galleryTitle: "Robotics, Hackathons & Innovation",
-    gallery: [
-      [img("hackathon"), "Hackathon"],
-      [img("prize"), "Prize"],
-      [img("hackathon3"), "Science expo"],
-    ],
+    gallery: [[img("hackathon"), "Hackathon"], [img("prize"), "Prize"], [img("hackathon3"), "Science expo"]],
   },
 };
 
@@ -219,24 +187,19 @@ export const WORK = [
     image: img("nabil_fellowship"),
     alt: "Nabil School of Social Entrepreneurship fellowship",
     photo: true,
-    photos: [
-      [img("presentation"), "Presenting during the Nabil fellowship"],
-      [img("session1"), "Participating in a Nabil fellowship session"],
-      [img("session2"), "Collaborative learning during the fellowship"],
-      [img("nabil4"), "Nabil fellowship event"],
-    ],
+    photos: [[img("presentation"), "Presenting during the Nabil fellowship"], [img("session1"), "Participating in a Nabil fellowship session"], [img("session2"), "Collaborative learning during the fellowship"], [img("nabil4"), "Nabil fellowship event"]],
   },
   {
     id: "npf",
     title: "Research Intern, National Policy Forum Nepal",
     text: "As a Research Intern in Education Policy at the National Policy Forum, I contributed to research on education reform, public education systems, and learning outcomes in Nepal. My work involved reviewing existing research, supporting policy development, and examining ways to improve teaching and student learning.",
     bullets: [
-      "Conducted literature reviews and policy analysis on Nepal’s education system.",
-      "Authored and published two policy articles on AI in public education and the impact of remittances on education.",
-      "Designed and implemented a survey of high school teachers in Kathmandu Metropolitan City.",
-      "Analyzed teaching practices and institutional challenges to identify areas for policy improvement.",
-      "Drafted policy recommendations to strengthen Nepal’s teacher professional development system and presented the report to the Ministry of Education, Science and Technology.",
-    ],
+  "Conducted literature reviews and policy analysis on Nepal’s education system.",
+  "Authored and published two policy articles on AI in public education and the impact of remittances on education.",
+  "Designed and implemented a survey of high school teachers in Kathmandu Metropolitan City.",
+  "Analyzed teaching practices and institutional challenges to identify areas for policy improvement.",
+  "Drafted policy recommendations to strengthen Nepal’s teacher professional development system and presented the report to the Ministry of Education, Science and Technology."
+],
     image: img("npf_logo"),
     alt: "National Policy Forum logo",
   },
@@ -244,12 +207,12 @@ export const WORK = [
     id: "helloworld",
     title: "AI Engineer, Hello World IT Solutions",
     text: "I worked as a Machine Learning Engineer, developing a BERT-based NLP model to classify 88 curriculum learning objectives across six levels of Bloom’s taxonomy, achieving approximately 92% accuracy.",
-    bullets: [
-      "Developed a BERT-based NLP classifier to assess the cognitive complexity of Nepal’s school curriculum.",
-      "Designed and implemented a BERT-based NLP classification model.",
-      "Analyzed 88 learning objectives from Nepal’s school curriculum.",
-      "Evaluated model performance against manually categorized learning objectives.",
-      "Achieved approximately 92% classification accuracy during model evaluation.",
+bullets: [
+  "Developed a BERT-based NLP classifier to assess the cognitive complexity of Nepal’s school curriculum.",
+  "Designed and implemented a BERT-based NLP classification model.",
+  "Analyzed 88 learning objectives from Nepal’s school curriculum.",
+  "Evaluated model performance against manually categorized learning objectives.",
+  "Achieved approximately 92% classification accuracy during model evaluation."
     ],
     image: img("hello-world-it-solutions-logo"),
     alt: "Hello World IT Solutions logo",
@@ -260,39 +223,13 @@ export const WORK = [
     title: "Project Coordinator: Urban TB Control Initiative, Japan-Nepal Health and Tuberculosis Research Association",
     text: "During my role as Project Coordinator for the Urban TB Control Initiative at JANTRA, I worked on strengthening diagnostic access and community-level tuberculosis surveillance in high-density urban areas.",
     bullets: [
-      "Organized AI-assisted tuberculosis screening for 500+ people.",
-      "Facilitated the use of AI-powered chest X-rays for preliminary TB detection.",
-      "Coordinated TB-LAMP testing to support tuberculosis diagnosis.",
-      "Supported 24 healthcare staff with diagnosis and reporting of suspected TB cases.",
-      "Mobilized and coordinated 50+ volunteers across 2 wards to lead community outreach and expand screening coverage.",
-    ],
+  "Organized AI-assisted tuberculosis screening for 500+ people.",
+  "Facilitated the use of AI-powered chest X-rays for preliminary TB detection.",
+  "Coordinated TB-LAMP testing to support tuberculosis diagnosis.",
+  "Supported 24 healthcare staff with diagnosis and reporting of suspected TB cases.",
+  "Mobilized and coordinated 50+ volunteers across 2 wards to lead community outreach and expand screening coverage."
+],
     image: img("jantra-logo"),
     alt: "Japan-Nepal Health and Tuberculosis Research Association logo",
-  },
-  {
-    id: "billion-bricks",
-    title: "Product Design Intern, Billion Bricks",
-    text: "As a Product Design Intern at Billion Bricks, I collaborated with the CEO on digital design projects for the World Trade Conference while researching user needs in sustainable housing. I also developed 3D prototypes and visual concepts using Blender and Sketch.",
-    bullets: [
-      "Collaborated with the CEO to design digital assets for the World Trade Conference.",
-      "Conducted user research to understand needs and perspectives related to sustainable housing.",
-      "Developed 3D prototypes and product concepts using Blender and Sketch.",
-      "Translated user research insights into visual concepts to support sustainable housing product development.",
-    ],
-    image: img("billionbricks"),
-    alt: "Billion Bricks",
-  },
-  {
-    id: "mp-pradip-paudel",
-    title: "Political Research & Constituency Affairs Intern, Office of Member of Parliament Pradip Paudel (Kathmandu Constituency No. 5)",
-    text: "As an intern at the Office of Member of Parliament Pradip Paudel, I gained firsthand experience in constituency affairs, electoral analysis, and Nepal’s political economy. My responsibilities included organizing voter information and supporting official correspondence.",
-    bullets: [
-      "Cataloged approximately 300 voter records to support electoral analysis and constituency data management.",
-      "Drafted 20+ formal reception invitations for official and constituency-related engagements.",
-      "Studied Nepal’s political economy, governance, and public policy under the guidance of a Federal Member of Parliament.",
-      "Gained practical exposure to constituency representation, public engagement, and parliamentary affairs.",
-    ],
-    image: img("ministry"),
-    alt: "Office of Member of Parliament Pradip Paudel",
   },
 ];
